@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta nome="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de Notícias | Global & Nacional</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles/body.css"></link>
+    <link rel="stylesheet" href="styles/footer.css"></link>                                    
+    <link src="styles/header.css"></link>
+    <link rel="stylesheet" href="styles/index.css"></link>
+    <link rel="stylesheet" href="styles/main.css"></link>
+    <link rel="stylesheet" href="styles/section.css"></link>
+ </head>
+<body class="bg-gray-50 text-gray-900">
+    <header class="bg-white border-b sticky top-0 z-50">
+        <div class="container header-content"></div>
+         <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-3xl font-black tracking-tighter text-red-600">INFO<span class="text-slate-800">MUNDO</span></h1>
+            <nav class="hidden md:flex space-x-8 font-semibold text-sm uppercase">
+            <nav class="nav-links"></nav>
+                <a href="#nacional" class="hover:text-red-600">Nacional</a>
+                <a href="#internacional" class="hover:text-red-600">Internacional</a>
+                <a href="#economia" class="hover:text-red-600">Economia</a>
+                <a href="#tecnologia" class="hover:text-red-600">Tecnologia</a>
+            </nav>
+            <div class="flex items-center space-x-4">
+                <button class="bg-gray-100 p-2 rounded-full hover:bg-gray-200">🔍</button>
+                <input class="styled" type="button" value="buscar"/>
+            </div>
+        </div>
+    </header>
+    <section class="container">
+        <div class="destaque">
+            <img src="https://agenciacenarium.com.br/wp-content/uploads/2025/11/54907854708-b49baca9ce-k.jpg" alt="Destaque" class="absolute inset-0 w-full h-full object-cover opacity-50">
+            <div class="relative p-8 md:p-12 w-full md:w-2/3">
+                <span class="bg-red-600 text-white px-3 py-1 text-xs font-bold rounded mb-4 inline-block">MUNDO</span>
+                <h2 class="text-3xl md:text-5xl font-bold text-white mb-4 leading-tight">Crise climática: Líderes mundiais se reúnem para novo acordo histórico</h2>
+                <p class="text-gray-200 text-lg mb-6">A cúpula internacional busca reduzir em 40% a emissão de poluentes até 2030.</p>
+                <a href="#" class="bg-white text-slate-900 px-6 py-3 rounded-lg font-bold hover:bg-red-600 hover:text-white transition">Ler matéria completa</a>
+            </div>
+        </div>
+    </section>
+    <section id="nacional" class="container mx-auto px-4 mt-16">
+        <div class="flex items-center mb-8">
+            <h2 class="text-2xl font-bold border-l-4 border-red-600 pl-4 uppercase tracking-wider">Brasil</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="bg-white rounded-lg overflow-hidden shadow-sm news-card border border-gray-100">
+                <div class="overflow-hidden">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5xwNsV12NOm5fRfR1nGBA-JpIAC9MHqHIuw&" class="w-full h-40 object-cover">
+                </div>
+                <div class="p-4">
+                    <h3 class=>PIB brasileiro cresce acima do esperado no último trimestre</h3>
+                    <p class="text-sm font-bold border-l-4 text-gray-500 mt-2 italic">Economia • 2h atrás</p>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg overflow-hidden shadow-sm news-card border border-gray-100">
+                <div class="overflow-hidden">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBdHLc05xCnl5kYrFiYX6Z7txOiaQLMxraFg&s" class="w-full h-40 object-cover">
+                </div>
+                <div class="p-4">
+                    <h3 class=>Novas vacinas chegam aos postos de saúde de todo o país</h3>
+                    <p class="text-sm font-bold border-l-4 text-gray-500 mt-2 italic">Saúde • 4h atrás</p>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg overflow-hidden shadow-sm news-card border border-gray-100 md:hidden lg:block">
+                <div class="overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=400" class="w-full h-40 object-cover">
+                </div>
+                <div class="p-4">
+                    <h3 class=>Setor imobiliário vê alta histórica em grandes capitais</h3>
+                    <p class="text-sm font-bold border-l-4 text-gray-500 mt-2 italic">Negócios • 5h atrás</p>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg overflow-hidden shadow-sm news-card border border-gray-100">
+                <div class="overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1577495508048-b635879837f1?auto=format&fit=crop&w=400" class="w-full h-40 object-cover">
+                </div>
+                <div class="p-4">
+                    <h3 class=>Festival de cinema atrai milhares de turistas em Gramado</h3>
+                    <p class="text-sm font-bold border-l-4 text-gray-500 mt-2 italic cursor-pointer">Cultura • 6h atrás</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="internacional" class="bg-slate-100 ">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center mb-8">
+                <h2 class="text-2xl font-bold border-l-4 border-blue-600 pl-4 uppercase tracking-wider">Internacional</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div class="col-span-1 md:col-span-2 space-y-6">
+                    <a href="#" class="news-card flex flex-col md:flex-row bg-white rounded-xl overflow-hidden shadow-sm">
+        <div class="img-wrapper w-full md:w-60 h-48">
+          <img
+            src="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=300"
+            alt="Dólar Americano"
+          />
+        </div>
+        <div class="p-6">
+          <h4 class="card-title text-xl font-bold mb-2 text-gray-900 cursor-pointer">
+            Moeda digital europeia entra em fase final de testes
+          </h4>
+          <p class="text-gray-600 text-sm mb-4">
+            O Banco Central Europeu confirmou que a nova infraestrutura está pronta para operar em 2027.
+          </p>
+          <span class="text-xs font-bold text-blue-600 hover:text-red-600 cursor-pointer">EUROPA</span>
+        </div>
+      </a>
+
+      <!-- Notícia 2: Telescópio James Webb -->
+      <a href="#" class="news-card flex flex-col md:flex-row bg-white rounded-xl overflow-hidden shadow-sm">
+        <div class="img-wrapper w-full md:w-60 h-48">
+          <img
+            src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=300"
+            alt="Telescópio James Webb"
+          />
+        </div>
+        <div class="p-6">
+          <h4 class="card-title text-xl font-bold mb-2 text-gray-900 cursor-pointer">
+            Telescópio James Webb descobre galáxia idêntica à Via Láctea
+          </h4>
+          <p class="text-gray-600 text-sm mb-4">
+            A descoberta desafia as teorias atuais sobre a formação do universo primitivo.
+          </p>
+          <span class="text-xs font-bold text-blue-600 hover:text-red-600 cursor-pointer">CIÊNCIA</span>
+        </div>
+      </a>
+                </div>
+                <aside class="bg-white p-6 rounded-xl border border-gray-200">
+                    <h3 class="text-lg font-black mb-4 uppercase border-b pb-2">Mais Lidas</h3>
+                    <ol class="space-y-4">
+                        <li class="flex items-start space-x-3">
+                            <span class="text-2xl font-black text-gray-200 italic">01</span>
+                            <p class="font-bold text-sm hover:text-red-600 cursor-pointer">Alta do petróleo impacta transportes globais.</p>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <span class="text-2xl font-black text-gray-200 italic">02</span>
+                            <p class="font-bold text-sm hover:text-red-600 cursor-pointer">Novas regras de visto para nômades digitais na Ásia.</p>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <span class="text-2xl font-black text-gray-200 italic">03</span>
+                            <p class="font-bold text-sm hover:text-red-600 cursor-pointer">Olimpíadas: Comitê anuncia nova sede para 2036.</p>
+                        </li>
+                    </ol>
+                </aside>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <h2 class=>INFO MUNDO</h2>
+            <p class=>Notícias verificadas em tempo real. O seu compromisso com a verdade em primeiro lugar.</p>
+            <div class="links">
+                <p>&copy; 2026 InfoMundo News. Todos os direitos reservados.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-white">Privacidade</a>
+                    <a href="#" class="hover:text-white">Termos de Uso</a>
+                    <a href="#" class="hover:text-white">Contato</a>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-reddit"></i>
+                    <i class="fa-brands fa-threads"></i>
+                    <i class="fa-brands fa-whatsapp"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
